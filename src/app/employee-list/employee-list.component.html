@@ -1,0 +1,34 @@
+<div class="container">
+    <div class="row">
+          <div class="col-md-8 offset-md-2">
+               <h3 class="text-center mt-5 mb-3">Employee List</h3>
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>Id</th>
+                            <th>First Name</th>
+                            <th>Last Name</th>
+                            <th>Email Id</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr *ngFor="let e of employees">
+                           <td>{{e.id}}</td>
+                           <td>{{e.firstName}}</td>
+                           <td>{{e.lastName}}</td>
+                            <td>{{e.emailId}}</td>
+                            <td>
+                                <button class="btn btn-info" (click)="updateEmp(e.id)">Update</button>&nbsp;&nbsp;
+                                <button class="btn btn-danger" (click)="deleteEmp(e.id)">Delete</button>&nbsp;&nbsp;
+                                <button class="btn btn-primary" (click)="viewEmp(e.id)">View Details</button>
+                            </td>
+                        </tr>
+                    </tbody>
+
+                </table>
+          </div>
+
+    </div>
+      
+</div>
